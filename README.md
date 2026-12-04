@@ -96,12 +96,6 @@ Open the URL displayed in the terminal after the application starts.
 
 ```
 
-The following code snippet illustrates the output of the above code snippet.
-
-**Output:**
-
-![](/all-axis-labels.png)
-
 ## Conclusion
 
 We hope you enjoyed learning how to display axis labels smartly without intersecting in Blazor Chart component.
