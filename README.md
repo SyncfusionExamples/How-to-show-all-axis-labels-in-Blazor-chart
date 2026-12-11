@@ -1,12 +1,12 @@
-# How-to-show-all-axis-labels-in-Blazor-chart
+# How to Show All Axis Labels in a Syncfusion Blazor Chart
 
-This article explains how to display axis labels without intersecting in the Blazor Chart Component.
+## Overview
 
-**Showing all axis labels in Blazor chart**
+This sample demonstrates how to display all category axis labels in a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component when labels would normally overlap due to limited axis space.
 
-By default, the axis labels that intersect with each other will be trimmed. [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) has options to make all the labels visible and position the collided labels smartly by using [LabelIntersectAction](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html) property.
+The application renders a column chart using category-based data and configures the primary X-axis with the [`LabelIntersectAction`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html) property. Instead of trimming or hiding labels, the sample rotates intersecting labels by 45 degrees so that each category remains visible and readable. This technique is useful when visualizing datasets that contain long text labels or a large number of categories.
 
-The [LabelIntersectAction](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html) property includes the following customization actions:
+The `LabelIntersectAction` property includes the following customization actions:
 
 - [None](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html#Syncfusion_Blazor_Charts_LabelIntersectAction_None)- Show all labels, regardless of intersections.
 - [Hide](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html#Syncfusion_Blazor_Charts_LabelIntersectAction_Hide)- Hide labels that intersect with each other.
@@ -16,9 +16,43 @@ The [LabelIntersectAction](https://help.syncfusion.com/cr/blazor/Syncfusion.Blaz
 - [Rotate45](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html#Syncfusion_Blazor_Charts_LabelIntersectAction_Rotate45)- Rotate labels by 45 degrees when they intersect.
 - [Rotate90](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.LabelIntersectAction.html#Syncfusion_Blazor_Charts_LabelIntersectAction_Rotate90)- Rotate labels by 90 degrees when they intersect. 
 
-In the following code example, the intersect labels are rotated to 45 degrees.
- 
-**Index.razor**
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`AxisLabel.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `AxisLabel.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
+
+**Home.razor**:
 
 ```cshtml
 
@@ -62,15 +96,9 @@ In the following code example, the intersect labels are rotated to 45 degrees.
 
 ```
 
-The following code snippet illustrates the output of the above code snippet.
+## Conclusion
 
-**Output:**
-
-![](/all-axis-labels.png)
-
-**Conclusion**
-
-I hope you enjoyed learning how to display axis labels smartly without intersecting in Blazor Chart Component.
+We hope you enjoyed learning how to display axis labels smartly without intersecting in Blazor Chart component.
 
 You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
 
